@@ -9,14 +9,13 @@ sidebar:
 
     # Profile information
     name: Youngho Lee (이영호)
-    tagline: Professor, AR/VR researcher
+    tagline: Professor of Computer Engineering, Mokpo National University
     avatar: profile.jpeg  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
     # Sidebar links
-    이메일: youngho.lee@gmail.com
-    전화: N/A
-    timezone: Korea Timezone
-    국적: 한국인
+    email: youngho@ce.mokpo.ac.kr
+    phone: +82-61-450-2448
+    timezone: Asia/Seoul
     website: uvr.ce.mokpo.ac.kr #do not add http://
     linkedin:
     xing: 
@@ -36,40 +35,26 @@ sidebar:
         - idiom: Korean (한국어)
           level: Native
 
-        - idiom: English
-          level: not bad
 
     
-
-    interests:
-      title: 관심분야
-      info:
-        - item: 집안일 하기
-          link:
-
-        - item: 넷플릭스 보기
-          link:
-
-        - item: 잠자기
-          link:
 
 career-profile:
     title: 경력요약 (Career Profile)
     summary: |
-      Youngho Lee received his BS in Dept. of Mathematics from Korea Advanced Institute of Science and Technology (KAIST), Daejon, Korea, in 1999 and M.S. degree in the Dept. of Information and communication from Gwangju Institute of Science and Technology (GIST), Gwanju, Korea, in 2001. In 2008, he received his Ph.D. (Advisor: Prof. Woontack Woo) in School of Information & Mechatronics from Gwangju Institute of Science and Technology (GIST). He was a Post-doctoral research fellow and Research Assistant Professor at GIST CTI in 2008 and 2009 respectively. Since Sept. 2009, he has been with the Mokpo National University (MNU), where he is a Professor in the Department of Computer Engineering. His research interests include Context-aware computing, HCI, virtual/augmented reality, culture technology, etc.
+      이영호는 국립목포대학교 컴퓨터공학과 교수로 2009년부터 재직 중입니다. KAIST에서 수학 학사, GIST에서 정보통신공학 석사와 박사 학위를 받았습니다.
+
+      주요 연구 분야는 가상·증강·확장현실(VR/AR/XR), 인간–컴퓨터 상호작용(HCI)과 사용성 평가, 스마트 글래스 기반 원격협업 및 실감형 훈련, 생성형 AI를 활용한 교육과 협력학습 분석입니다.
+
+      Youngho Lee is a professor of computer engineering at Mokpo National University. His research spans XR, HCI and usability evaluation, smart glasses for remote collaboration and immersive training, and generative AI in education.
 education:
     title: 교육 (Education)
     info:
       - degree: Ph.D in Information & Communications
         university: Gwangju Institute of Science & Technology (GIST)
         time: 2002 - 2008
-        details: |
-          studying hard
       - degree: MSc in Information & Communications
         university: Gwangju Institute of Science & Technology (GIST)
         time: 1999 - 2001
-        details: |
-          studying hard
       - degree: BSc in  Mathematics
         university: Korea Advanced Institute of Science and Technology (KAIST)
         time: 1995 - 1999
@@ -81,7 +66,7 @@ experiences:
     info:
       - role: Professor
         time: 2009 - Present
-        company: School of Computers, Mokpo National University
+        company: Department of Computer Engineering, Mokpo National University
         details: |
           2009년 9월부터 목포대학교 컴퓨터공학과 교수로 현재까지 재직중임. 
       - role: 논문지 편집위원 & 사업이사
@@ -91,7 +76,7 @@ experiences:
            2024년부터 한국컴퓨터그래픽스학회 사업이사로 임명됨. 
       - role: 논문지 편집위원 & 사업이사
         time: 2024.3.1 - 2026.2.28
-        company: <a href ="https://kism.or.kr/bbs/content.php?co_id=IN07000000">한국스마미디어학회</a>
+        company: <a href ="https://kism.or.kr/bbs/content.php?co_id=IN07000000">한국스마트미디어학회</a>
         details: |
            2024년부터 한국스마트미디어학회 상임이사로 임명됨. 
       
@@ -141,14 +126,26 @@ experiences:
 projects:
     title: 프로젝트 (Projects)
     intro: >
-      This is a list of recent projects.
+      연구 프로젝트와 공개 강의 자료입니다.
     assignments:
+      - title: 스마트 글래스 기반 원격협업
+        link: https://github.com/niko2204/Remote-Assist-WebRTC
+        tagline: WebRTC 기반 원격 지원 프로젝트
+
+      - title: HCI 사용성평가 방법론
+        link: https://github.com/niko2204/-book-Usability-Evaluation-Methodology
+        tagline: 학부·대학원 교재와 강의자료
+
+      - title: AI활용코딩연습 (ZBE135)
+        link: https://github.com/MNU-AI-Programming/AI-Assisted-Python-Programming
+
+      - title: 실감미디어디자인
+        link: https://github.com/niko2204/ImmersiveMediaDesign
+
       - title: 행정안전부지원 재난안전사업(2023.4~2024.12)
-        link: "#"
         tagline: "해양경찰을 위한 스마트 글래스를 이용한 원격의료지도 시스템 개발"
 
       - title: 행정안전부지원 재난안전사업(2020.5~2022.12)
-        link: "#"
         tagline: "도서지역 재난사고 응급환자를 위한 증강현실 기반 원격협진 연구 (Emergency Medical Care Teleconsultation Supported by Augmented Reality Technologies for Urgent Patients in Islands)"
 
     
@@ -161,16 +158,13 @@ projects:
 #       Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
 #     contributions:
 #       - title: Tempo
-#         link: "#"
-#         tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
+# #         tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
 
 #       - title: Atom
-#         link: "#"
-#         tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
+# #         tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
 
 #       - title: Delta
-#         link: "#"
-#         tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
+# #         tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
 
 
 skills:
